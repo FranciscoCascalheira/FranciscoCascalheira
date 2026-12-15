@@ -1,15 +1,30 @@
 ## Francisco Cascalheira
 
-Second-year Computer Engineering student at FEUP, in Porto. I write the software
+Final-year Computer Engineering student at FEUP, in Porto. I write the software
 behind Câmara Municipal do Porto's summer-internship programme — alone, from the
 requirements meetings through to production.
 
-**This profile is close to empty, and that is not modesty. It is just where the
-work isn't.** The platform belongs to my employer and lives in a private
-repository, and it is the thing I have built that matters. My public contribution
-graph counts roughly twenty commits a year, which would tell you I do nothing.
-The honest fix is not to farm green squares; it is to put the evidence where you
-can check it without trusting me.
+**Most of what I build is private.** The platform belongs to my employer and lives
+in a private repository, and it is the thing I have built that matters. So the
+public evidence is in two places: the open work on agent authentication below, and
+the dossier after it.
+
+### Open work on agent authentication
+
+- **[mcp-auth-census](https://github.com/FranciscoCascalheira/mcp-auth-census)**: how
+  61,372 public MCP server entries ask agents to authenticate, using only what the
+  protocol makes public. Method, scripts and limits are in the repository.
+- **AAuth**: two failing tests showing that Hellō's HTTP signature library accepts
+  a signature that does not cover method, host or path, with a fix that enforces
+  those components and corrects `@query`
+  ([hellocoop/packages-js#81](https://github.com/hellocoop/packages-js/pull/81)).
+  Separately, a change so the AAuth agent library polls a `202` response with the
+  request's own credential, within bounds
+  ([aauth-dev/packages-js#47](https://github.com/aauth-dev/packages-js/pull/47)).
+  Both pull requests are still open, not yet merged.
+
+Also public: **[VETO](https://github.com/FranciscoCascalheira/veto)**, an LLM agent
+that tests an investment thesis premise by premise, with server-side web search.
 
 ### → [franciscocascalheira.com](https://www.franciscocascalheira.com)
 
