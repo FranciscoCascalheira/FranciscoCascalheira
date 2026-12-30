@@ -15,13 +15,13 @@ The code is private, but each has a case study on [my site](https://www.francisc
 
 Mostly about logins, signatures and access rules.
 
-- **[Dex](https://github.com/dexidp/dex/pull/5385)**: return `access_denied` to the client when someone presses "Cancel" on the consent screen, instead of a 500 page.
+- **[Dex](https://github.com/dexidp/dex/pull/5385)** (merged): "Cancel" on the consent screen now returns `access_denied` to the client, instead of a 500 page.
 - **[cedar-go](https://github.com/cedar-policy/cedar-go/pull/232)**: parenthesize policy expressions that Rust Cedar or cedar-go read back wrongly, or not at all.
 - **[Npgsql](https://github.com/npgsql/npgsql/pull/6832)** and **[Postgres.js](https://github.com/porsager/postgres/pull/1450)**: stop rejecting some correct PostgreSQL passwords. In Postgres.js the fix is partial.
 - **[structured-headers](https://github.com/evert/structured-headers/pull/94)**: reject invalid dates.
 - **AAuth**, a protocol for agent authentication: [require a signature to cover the method, host and path](https://github.com/hellocoop/packages-js/pull/81), and [send the token a person has just approved when the call is retried](https://github.com/aauth-dev/packages-js/pull/47).
 
-All open on 30 December 2026. [Where they stand now](https://github.com/search?q=author%3AFranciscoCascalheira+is%3Apr+-user%3AFranciscoCascalheira&type=pullrequests).
+The others were open on 30 December 2026. [Where they stand now](https://github.com/search?q=author%3AFranciscoCascalheira+is%3Apr+-user%3AFranciscoCascalheira&type=pullrequests).
 
 ### Repositories
 
