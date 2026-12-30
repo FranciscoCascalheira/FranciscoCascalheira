@@ -1,49 +1,32 @@
 ## Francisco Cascalheira
 
-Final-year Computer Engineering student at FEUP, in Porto. I write the software
-behind Câmara Municipal do Porto's summer-internship programme — alone, from the
-requirements meetings through to production.
+I'm a software engineer, in the final year of my degree at the University of Porto.
 
-**Most of what I build is private.** The platform belongs to my employer and lives
-in a private repository, and it is the thing I have built that matters. So the
-public evidence is in two places: the open work on agent authentication below, and
-the dossier after it.
+### Work
 
-### Open work on agent authentication
+The code is private, but each has a case study on [my site](https://www.franciscocascalheira.com).
 
-- **[mcp-auth-census](https://github.com/FranciscoCascalheira/mcp-auth-census)**: how
-  61,372 public MCP server entries ask agents to authenticate, using only what the
-  protocol makes public. Method, scripts and limits are in the repository.
-- **AAuth**: two failing tests showing that Hellō's HTTP signature library accepts
-  a signature that does not cover method, host or path, with a fix that enforces
-  those components and corrects `@query`
-  ([hellocoop/packages-js#81](https://github.com/hellocoop/packages-js/pull/81)).
-  Separately, a change so the AAuth agent library polls a `202` response with the
-  request's own credential, within bounds
-  ([aauth-dev/packages-js#47](https://github.com/aauth-dev/packages-js/pull/47)).
-  Both pull requests are still open, not yet merged.
+- **[opPORTOnities](https://www.franciscocascalheira.com/work/opportonities)**: the recruitment platform behind Porto City Council's summer internships. I built it alone.
+- **[UniSpot](https://www.franciscocascalheira.com/work/unispot)**: a staffing console that handled clocking and pay for the staff of 18 bars at the NOS Alive 2026 festival. I was lead developer, with two colleagues.
+- **[Network planner](https://www.franciscocascalheira.com/work/network-planner)**: a planning and cost model for a national bus network, built on open data for a tender bid. I wrote most of it, with two colleagues.
+- **[EngineHER](https://www.franciscocascalheira.com/work/engineher)**: a mentorship app for engineering students, built by a team of five. I did the architecture and integration.
 
-Also public: **[VETO](https://github.com/FranciscoCascalheira/veto)**, an LLM agent
-that tests an investment thesis premise by premise, with server-side web search.
+### Pull requests
 
-### → [franciscocascalheira.com](https://www.franciscocascalheira.com)
+Mostly about logins, signatures and access rules.
 
-An engineering dossier. It makes one claim — the city runs its programme on
-software I built alone — and then spends the rest of its length handing you the
-means to doubt it:
+- **[Dex](https://github.com/dexidp/dex/pull/5385)**: return `access_denied` to the client when someone presses "Cancel" on the consent screen, instead of a 500 page.
+- **[cedar-go](https://github.com/cedar-policy/cedar-go/pull/232)**: parenthesize policy expressions that Rust Cedar or cedar-go read back wrongly, or not at all.
+- **[Npgsql](https://github.com/npgsql/npgsql/pull/6832)** and **[Postgres.js](https://github.com/porsager/postgres/pull/1450)**: stop rejecting some correct PostgreSQL passwords. In Postgres.js the fix is partial.
+- **[structured-headers](https://github.com/evert/structured-headers/pull/94)**: reject invalid dates.
+- **AAuth**, a protocol for agent authentication: [require a signature to cover the method, host and path](https://github.com/hellocoop/packages-js/pull/81), and [send the token a person has just approved when the call is retried](https://github.com/aauth-dev/packages-js/pull/47).
 
-- **The council's own signed minutes**, published on cm-porto.pt, which record the
-  final placements as the result of *"o processo de matching realizado em
-  plataforma digital própria do Programa"*. They do not mention my name. They are
-  the council's account of its own programme, written without reference to me.
-- **The platform**, which the city's TERA site links to, answering right now.
-- **A real PostgreSQL**, compiled to WebAssembly and running in your browser,
-  replaying a double-placement race against the actual guards from three points in
-  the repository's history — including the part where the fix I shipped for it
-  turned out not to work.
-- **[The source of the dossier itself](https://github.com/FranciscoCascalheira/personal-website)**,
-  including the script that fails my build when one of its numbers stops being
-  true. It has caught me twice.
+All open on 30 December 2026. [Where they stand now](https://github.com/search?q=author%3AFranciscoCascalheira+is%3Apr+-user%3AFranciscoCascalheira&type=pullrequests).
 
-Nothing there asks you to take my word for it, which is the only reason it is
-worth reading.
+### Repositories
+
+- **[mcp-auth-census](https://github.com/FranciscoCascalheira/mcp-auth-census)**: how remote servers in the public MCP registry ask agents to authenticate. Of the 54,904 entries that answered, 61% let a client connect with no credentials.
+- **[aauth-pq-header-sizes](https://github.com/FranciscoCascalheira/aauth-pq-header-sizes)**: with ML-DSA-65 throughout, an AAuth request gets a 400 from nginx and Apache at their default limits.
+- **[n8n-nodes-http-message-signatures](https://github.com/FranciscoCascalheira/n8n-nodes-http-message-signatures)**: an n8n node that signs HTTP requests with Ed25519 (RFC 9421).
+- **[compline](https://github.com/FranciscoCascalheira/compline)**: drafts the technical file for the EU's Cyber Resilience Act from a repository.
+- **[veto](https://github.com/FranciscoCascalheira/veto)**: tests an investment thesis one premise at a time.
