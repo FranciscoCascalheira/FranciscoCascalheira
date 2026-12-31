@@ -16,6 +16,7 @@ The code is private, but each has a case study on [my site](https://www.francisc
 Mostly about logins, signatures and access rules.
 
 - **[Dex](https://github.com/dexidp/dex/pull/5385)** (merged): "Cancel" on the consent screen now returns `access_denied` to the client, instead of a 500 page.
+- **[NSign](https://github.com/Unisys/NSign/security/advisories/GHSA-g644-q7qj-x5pp)** (merged, in 1.2.10): percent-encode query parameter values when verifying an HTTP message signature, as the signer already did. I reported it privately first.
 - **[cedar-go](https://github.com/cedar-policy/cedar-go/pull/232)**: parenthesize policy expressions that Rust Cedar or cedar-go read back wrongly, or not at all.
 - **[Npgsql](https://github.com/npgsql/npgsql/pull/6832)** and **[Postgres.js](https://github.com/porsager/postgres/pull/1450)**: stop rejecting some correct PostgreSQL passwords. In Postgres.js the fix is partial.
 - **[structured-headers](https://github.com/evert/structured-headers/pull/94)**: reject invalid dates.
